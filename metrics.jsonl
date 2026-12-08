@@ -7316,3 +7316,4 @@
 {"date": "2026-12-06T22:15:43+00:00", "price": 46386.0, "mayer": 0.66, "fear_greed": {"value": 8, "classification": "Extreme Fear"}, "mvrv": 0.83}
 {"date": "2026-12-07T03:55:29+00:00", "price": 47123.0, "mayer": 0.67, "fear_greed": {"value": 6, "classification": "Extreme Fear"}, "mvrv": 0.9}
 {"date": "2026-12-07T14:30:57+00:00", "price": 46265.0, "mayer": 0.66, "fear_greed": {"value": 6, "classification": "Extreme Fear"}, "mvrv": 0.9}
+{"date": "2026-12-08T03:55:02+00:00", "price": 46995.0, "mayer": 0.67, "fear_greed": {"value": 7, "classification": "Extreme Fear"}, "mvrv": 0.92}
